@@ -1,7 +1,7 @@
 // Position in this list is the class number the shoe model outputs.
 export const PRODUCTS = [
-  ['Dunk Low', 1600], ['Air Jordan Gym Red', 1500], ['Nike Air 270', 1200], ['Yeezy', 900], ['NMD', 1300],
-  ['EQT', 2000], ['Air Force', 2500], ['Air Max 95', 1700], ['Converse 1970', 1800], ['Ultra Boost', 1500],
+  ['Adidas Ultraboost', 1600], ['Air Jordan 1 High', 1500], ['Nike Air Max 270', 1200], ['S.Y.M 運動鞋', 900], ['White Whale 運動鞋', 1300],
+  ['黑黃網布鞋', 2000], ['Arnor 慢跑鞋', 2500], ['Diadora 慢跑鞋', 1700], ['Nike Air Max 95', 1800], ['Nike Air Presto', 1500],
 ].map(([name, price], id) => ({ id, name, price, image: `/products/${id}.jpg` }));
 
 // Everything lives in this browser; nothing is sent to a server.
