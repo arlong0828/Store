@@ -158,7 +158,7 @@ function registerPage() {
       showError(error.friendly ? error.message : '建立失敗，請檢查網路後再試。');
       form.scrollIntoView();
       button.disabled = false;
-      button.textContent = '建立帳號 →';
+      button.textContent = '建立帳號';
     }
   };
   label();
@@ -199,7 +199,7 @@ function shoppingPage() {
         return;
       }
       cart.add(id);
-      result.textContent = `✓ ${PRODUCTS[id].name}（信心 ${percent}%），已加入清單`;
+      result.textContent = `${PRODUCTS[id].name}（信心 ${percent}%），已加入清單`;
       const panel = $('[data-cart]');
       if (panel) panel.innerHTML = cartPreview();
     } catch (error) {
